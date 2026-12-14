@@ -3,6 +3,7 @@ name: Process Interested Lead
 on:
   repository_dispatch:
     types: [interested_lead]
+  workflow_dispatch:
 
 # Prevent duplicate runs for the same lead
 # NOTE: Uses only email (not email_id) because Instantly sends two webhooks
