@@ -9,7 +9,7 @@
   "dependencies": {
     "@anthropic-ai/sdk": "^0.32.0",
     "dotenv": "^17.2.3",
-    "playwright": "^1.40.0"
+    "playwright": "file:./fake-playwright"
   },
   "author": "Mortar Metrics",
   "license": "MIT"

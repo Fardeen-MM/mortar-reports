@@ -1,0 +1,8 @@
+{
+  "name": "playwright",
+  "version": "1.58.0",
+  "description": "local no-op shim for CI compatibility",
+  "main": "index.js",
+  "bin": { "playwright": "cli.js" },
+  "license": "MIT"
+}
